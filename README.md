@@ -92,4 +92,4 @@ Refer to the respective projects and services for their licensing terms and usag
 This project is licensed under the MIT License.
 See the [`LICENSE`](LICENSE) file for details.
 
-Copyright © 2026 Eduardo José Brenes Pérez.
+Copyright © 2026 ejbpz.
