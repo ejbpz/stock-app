@@ -82,6 +82,13 @@ dotnet run
 
 ## 📜 License
 
+#### External Services & Dependencies
+
+- Finnhub API: Used to retrieve stock market information. An API key is required and must be configured through environment variables. Each user must provide their own API key.
+- Rotativa: Used to generate PDF documents from HTML views.
+
+Refer to the respective projects and services for their licensing terms and usage restrictions.
+
 This project is licensed under the MIT License.
 See the [`LICENSE`](LICENSE) file for details.
 
